@@ -26,5 +26,8 @@
 
 <img width="1713" height="747" alt="Screenshot 2026-07-28 at 15-40-58 Indices Monitor - Europe   CAC 40" src="https://github.com/user-attachments/assets/d0e951b4-6b3e-4e30-8aff-19d989dc408d" />
 
+<img width="1713" height="747" alt="Screenshot 2026-07-28 at 15-50-15 Indices Monitor - Europe   CAC 40" src="https://github.com/user-attachments/assets/ee974b4c-2b00-4547-bc11-b3ec93881cd8" />
+
+
 
 By Gleaphe 2026 .
